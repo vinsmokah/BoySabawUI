@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">BoySabawUI</string>
+
+    <!-- Login/Signup common -->
+    <string name="welcome_text">Welcome</string>
+    <string name="sign_in_to_order">Sign in to order.</string>
+    <string name="email_address">Email Address</string>
+    <string name="email_hint">admin@gmail.com</string>
+    <string name="password">Password</string>
+    <string name="password_hint">Password</string>
+    <string name="login">Login</string>
+    <string name="or_sign_in_with">  or sign in with  </string>
+    <string name="facebook_login_desc">Facebook Login</string>
+    <string name="google_login_desc">Google Login</string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+    <string name="sign_up">Sign up</string>
+
+    <!-- Payment -->
+    <string name="select_payment_method">Select Payment Method</string>
+    <string name="cash">Cash</string>
+    <string name="cash_desc">Enter Cash Amount Received</string>
+    <string name="credit_debit_card">Credit / Debit Card</string>
+    <string name="card_desc">Visa, Mastercard</string>
+    <string name="gcash">Gcash</string>
+    <string name="gcash_desc">QR scan or reference number</string>
+    <string name="paypal">PayPal</string>
+    <string name="paypal_desc">E-wallet payment</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="discount">Discount</string>
+    <string name="payment_received">Payment Received</string>
+    <string name="confirm_payment">Confirm Payment</string>
+</resources>

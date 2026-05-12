@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F2">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottomNav">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Top Search Bar -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingLeft="16dp"
+                    android:paddingRight="16dp"
+                    android:paddingTop="48dp"
+                    android:paddingBottom="16dp"
+                    android:gravity="center_vertical">
+                <EditText
+                    android:id="@+id/etSearch"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:hint="Search..."
+                    android:drawableStart="@android:drawable/ic_menu_search"
+                    android:drawablePadding="8dp"
+                    android:paddingStart="12dp"
+                    android:background="@drawable/search_background"
+                    android:inputType="text"
+                    android:layout_marginEnd="12dp"/>
+
+                <TextView
+                    android:id="@+id/btnFavorite"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:text="❤️"
+                    android:textSize="22sp"
+                    android:gravity="center"
+                    android:background="@drawable/search_background"/>
+
+            </LinearLayout>
+
+            <!-- Best Seller Banner -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardBestSeller"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="20dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="#1C3A2A">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal"
+                        android:padding="20dp">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="BEST SELLER"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                android:textColor="#FFFFFF"
+                                android:layout_marginBottom="4dp"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="One bowl of bulalo, and\nyour worries melt like\nmarrow in the broth."
+                                android:textSize="11sp"
+                                android:textColor="#CCFFD0"
+                                android:layout_marginBottom="12dp"/>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnBuyNow"
+                                android:layout_width="wrap_content"
+                                android:layout_height="36dp"
+                                android:paddingStart="16dp"
+                                android:paddingEnd="16dp"
+                                android:text="Buy Now"
+                                android:textColor="#FFFFFF"
+                                android:textSize="13sp"
+                                app:backgroundTint="#2E6B45"
+                                app:cornerRadius="20dp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/imgBestSeller"
+                            android:layout_width="120dp"
+                            android:layout_height="120dp"
+                            android:src="@drawable/bulalo"
+                            android:scaleType="centerCrop"
+                            app:layout_constraintEnd_toEndOf="parent"/>
+
+                    </LinearLayout>
+
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Categories Label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Categories"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A1A"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Category Tabs -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:id="@+id/layoutCategories"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+
+                    <LinearLayout android:id="@+id/catAll" android:layout_width="72dp" android:layout_height="80dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/tab_selected_background" android:layout_marginEnd="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🍽️" android:textSize="28sp" android:gravity="center"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="All" android:textSize="11sp" android:textColor="#1C3A2A" android:textStyle="bold"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/catDrinks" android:layout_width="72dp" android:layout_height="80dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/tab_background" android:layout_marginEnd="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🥤" android:textSize="28sp" android:gravity="center"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Drinks" android:textSize="11sp" android:textColor="#1A1A1A"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/catMains" android:layout_width="72dp" android:layout_height="80dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/tab_background" android:layout_marginEnd="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🍗" android:textSize="28sp" android:gravity="center"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mains" android:textSize="11sp" android:textColor="#1A1A1A"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/catAppetizer" android:layout_width="72dp" android:layout_height="80dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/tab_background" android:layout_marginEnd="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🍢" android:textSize="28sp" android:gravity="center"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Appetizer" android:textSize="11sp" android:textColor="#1A1A1A"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/catSoups" android:layout_width="72dp" android:layout_height="80dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/tab_background">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🍜" android:textSize="28sp" android:gravity="center"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Soups" android:textSize="11sp" android:textColor="#1A1A1A"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Suggested For You -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Suggested for you"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A1A"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Food List -->
+            <LinearLayout
+                android:id="@+id/layoutFoodList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="8dp"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:elevation="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <ImageView android:id="@+id/ivNavHome" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_home" app:tint="#000000"/>
+            <TextView android:id="@+id/tvNavHome" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textSize="12sp" android:textColor="#000000" android:textStyle="bold" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navMenu" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <ImageView android:id="@+id/ivNavMenu" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_menu" app:tint="#999999"/>
+            <TextView android:id="@+id/tvNavMenu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Menu" android:textSize="12sp" android:textColor="#999999" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navCart" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@+id/ivNavCart" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_cart" app:tint="#999999"/>
+                <TextView android:id="@+id/tvCartBadge" android:layout_width="16dp" android:layout_height="16dp" android:text="0" android:textSize="9sp" android:textColor="#FFFFFF" android:gravity="center" android:background="@drawable/badge_green" android:layout_gravity="top|end" android:visibility="gone"/>
+            </FrameLayout>
+            <TextView android:id="@+id/tvNavCart" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cart" android:textSize="12sp" android:textColor="#999999" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <ImageView android:id="@+id/ivNavProfile" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_profile" app:tint="#999999"/>
+            <TextView android:id="@+id/tvNavProfile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Profile" android:textSize="12sp" android:textColor="#999999" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
